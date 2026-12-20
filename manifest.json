@@ -1,0 +1,10 @@
+{
+  "name": "Rudransh Studio",
+  "short_name": "Rudransh Studio",
+  "description": "Anirudh Singh \u2014 Video Editing & Cinematography Portfolio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07090E",
+  "theme_color": "#07090E",
+  "icons": []
+}
